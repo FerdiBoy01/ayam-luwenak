@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ayam Luwenak Pekanbaru — Lunak Tulangnya, Enak Ayamnya! (Est. 2019)</title>
+  <meta name="description" content="Ayam Luwenak Pekanbaru (Est. 2019) — Spesialis Ayam Presto Tulang Lunak Goreng & Bakar, Bandeng/Sarden Duri Lunak, Lele Kriuk & Sambal Khas Nusantara. Cabang Sukajadi, Gobah & Parit Indah." />
+  <link rel="icon" type="image/png" href="assets/images/favicon.png" />
+
+  <!-- Google Fonts: Bricolage Grotesque & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Top Announcement Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__status" id="openStatusBadge">
+        <span class="status-dot"></span>
+        <span id="openStatusText">Buka Setiap Hari • 09.30 – 20.45 WIB</span>
+      </div>
+      <div class="topbar__links">
+        <span>📍 Pekanbaru: Sukajadi • Gobah • Parit Indah</span>
+        <span class="topbar__divider">|</span>
+        <a href="https://www.instagram.com/ayamluwenakpku/" target="_blank" rel="noopener noreferrer">@ayamluwenakpku</a>
+        <span class="topbar__divider">|</span>
+        <a href="https://wa.me/6285831840825" target="_blank" rel="noopener noreferrer">WA: 0858-3184-0825</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar__inner">
+      <a href="#beranda" class="navbar__brand" aria-label="Ayam Luwenak Pekanbaru">
+        <img src="assets/images/logo.png" alt="Logo Ayam Luwenak Pekanbaru" class="navbar__logo" />
+      </a>
+
+      <nav class="navbar__nav" id="navMenu" aria-label="Navigasi Utama">
+        <a href="#keunggulan" class="navbar__link">Keunggulan</a>
+        <a href="#menu" class="navbar__link">Menu &amp; Harga</a>
+        <a href="#nasi-kotak" class="navbar__link">Nasi Kotak &amp; Acara</a>
+        <a href="#cabang" class="navbar__link">Lokasi Cabang</a>
+        <a href="#ulasan" class="navbar__link">Ulasan</a>
+      </nav>
+
+      <div class="navbar__actions">
+        <button type="button" class="cart-trigger" id="cartToggleBtn" aria-label="Buka Keranjang Pesanan">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          <span class="cart-trigger__label">Pesanan</span>
+          <span class="cart-trigger__count" id="cartCountBadge">0</span>
+        </button>
+
+        <a href="#menu" class="btn btn--primary btn--sm navbar__cta">Pesan Sekarang</a>
+
+        <button type="button" class="hamburger" id="mobileMenuBtn" aria-label="Buka Menu Navigasi" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="beranda">
+      <div class="hero__bg-glow"></div>
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="hero__eyebrow">
+            <span class="eyebrow-tag">EST. 2019 • KULINER KEBANGGAAN PEKANBARU</span>
+            <span class="eyebrow-rating">★ 4.9/5.0 Rating Pelanggan</span>
+          </div>
+
+          <h1 class="hero__title">
+            Lunak Tulangnya,<br />
+            Meresap Rempahnya,<br />
+            <span class="text-highlight">Luwenak</span> Ayamnya!
+          </h1>
+
+          <p class="hero__desc">
+            Nikmati sensasi <strong>Ayam Presto Tulang Lunak</strong> favorit warga Pekanbaru. Dimasak perlahan dengan racikan rempah Nusantara hingga empuk sampai ke tulang—disajikan hangat dengan sambal ulek nampol, tempe gurih, dan lalapan segar.
+          </p>
+
+          <div class="hero__cta-group">
+            <a href="#menu" class="btn btn--primary btn--lg">
+              <span>Lihat Menu &amp; Pesan</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+            <a href="#nasi-kotak" class="btn btn--outline-light btn--lg">
+              Paket Nasi Kotak / Acara
+            </a>
+          </div>
+
+          <div class="hero__platforms">
+            <span class="hero__platforms-label">Tersedia juga di:</span>
+            <div class="hero__platform-pills">
+              <a href="#cabang" class="platform-pill platform-pill--gofood">
+                <span class="dot"></span> GoFood (4.9 ★)
+              </a>
+              <a href="#cabang" class="platform-pill platform-pill--grab">
+                <span class="dot"></span> GrabFood (4.9 ★)
+              </a>
+              <a href="https://wa.me/6285831840825?text=Halo%20Admin%20Ayam%20Luwenak%20Pekanbaru,%20saya%20mau%20tanya%20menu%20dan%20pemesanan." target="_blank" rel="noopener noreferrer" class="platform-pill platform-pill--wa">
+                <span class="dot"></span> Order via WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual">
+          <div class="hero__frame">
+            <img src="assets/images/hero-ayam-goreng.jpg" alt="Paket Ayam Goreng Presto Tulang Lunak Khas Ayam Luwenak Pekanbaru" class="hero__img" />
+            <div class="hero__float-card hero__float-card--top">
+              <img src="assets/images/badge-est2019.png" alt="Est 2019" class="hero__est-badge" />
+              <div>
+                <strong>Sejak 2019 di PKU</strong>
+                <span>4+ Cabang Strategis</span>
+              </div>
+            </div>
+
+            <div class="hero__float-card hero__float-card--bottom">
+              <div class="float-icon">🍗</div>
+              <div>
+                <strong>100% Tulang Lunak</strong>
+                <span>Empuk dikunyah sampai habis!</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Ticker Marquee -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker__track">
+        <span>★ LUNAK TULANGNYA.. ENAK AYAMNYA..</span>
+        <span>★ SPESIALIS AYAM PRESTO GORENG &amp; BAKAR</span>
+        <span>★ BANDENG &amp; SARDEN DURI LUNAK</span>
+        <span>★ SAMBAL KHAS BIKIN NAMBAH NASI</span>
+        <span>★ SUKAJADI • GOBAH • PARIT INDAH</span>
+        <span>★ TERIMA PESANAN NASI KOTAK PEKANBARU</span>
+        <span>★ LUNAK TULANGNYA.. ENAK AYAMNYA..</span>
+        <span>★ SPESIALIS AYAM PRESTO GORENG &amp; BAKAR</span>
+        <span>★ BANDENG &amp; SARDEN DURI LUNAK</span>
+        <span>★ SAMBAL KHAS BIKIN NAMBAH NASI</span>
+        <span>★ SUKAJADI • GOBAH • PARIT INDAH</span>
+        <span>★ TERIMA PESANAN NASI KOTAK PEKANBARU</span>
+      </div>
+    </div>
+
+    <!-- Keunggulan / Craftsmanship Section -->
+    <section class="section features" id="keunggulan">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">KENAPA HARUS AYAM LUWENAK?</span>
+          <h2 class="section-title">Cita Rasa Presto Otentik yang Bikin Warga Pekanbaru Ketagihan</h2>
+          <p class="section-subtitle">
+            Bukan sekadar ayam goreng biasa. Setiap potong ayam melewati proses presto bertekanan dengan bumbu rempah pekat sehingga gurihnya meresap hingga ke sumsum tulang.
+          </p>
+        </div>
+
+        <div class="features__grid">
+          <article class="feature-card reveal">
+            <div class="feature-card__num">01</div>
+            <div class="feature-card__icon">🍲</div>
+            <h3 class="feature-card__title">Tulang Lunak Sempurna, Gurih Sampai Dalam</h3>
+            <p class="feature-card__text">
+              Dimasak menggunakan teknik presto khusus berjam-jam bersama kunyit, ketumbar, lengkuas, dan rempah pilihan. Tulang muda hingga tulang paha empuk disantap tanpa sisa!
+            </p>
+          </article>
+
+          <article class="feature-card feature-card--featured reveal">
+            <div class="feature-card__num">02</div>
+            <div class="feature-card__icon">🔥</div>
+            <h3 class="feature-card__title">Pilihan Goreng Garing atau Bakar Karamel</h3>
+            <p class="feature-card__text">
+              Suka tekstur renyah gurih? Pilih <strong>Ayam Presto Goreng</strong> hangat. Suka manis-gurih smoky? <strong>Ayam Presto Bakar</strong> dengan olesan bumbu kecap rempah siap memanjakan lidah.
+            </p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-card__num">03</div>
+            <div class="feature-card__icon">🌶️</div>
+            <h3 class="feature-card__title">Sambal Khas Nampol &amp; Lauk Pendamping Lengkap</h3>
+            <p class="feature-card__text">
+              Makin nikmat dipadukan dengan sambal ulek khas Luwenak, <strong>Mendoan hangat</strong>, <strong>Kol Goreng gurih</strong>, Tahu Penyet, hingga Hati Ampela berbumbu.
+            </p>
+          </article>
+        </div>
+
+        <!-- Quick Stats Strip -->
+        <div class="stats-strip reveal">
+          <div class="stat-item">
+            <span class="stat-item__value">2019</span>
+            <span class="stat-item__label">Tahun Berdiri di Pekanbaru</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">4.9 ★</span>
+            <span class="stat-item__label">Rating GoFood &amp; GrabFood</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">4+</span>
+            <span class="stat-item__label">Titik Cabang di Pekanbaru</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-item__value">100%</span>
+            <span class="stat-item__label">Halal, Higienis &amp; Fresh Setiap Hari</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu & Direct Order Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">DAFTAR MENU FAVORIT</span>
+          <h2 class="section-title">Pilih Menu Kesukaanmu &amp; Pesan Langsung</h2>
+          <p class="section-subtitle">
+            Pesan langsung via WhatsApp untuk <strong>Ambil Sendiri (Tanpa Antre)</strong>, <strong>Reservasi Makan di Tempat</strong>, atau <strong>Pesan Antar</strong> dari cabang terdekatmu.
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="menu-controls reveal">
+          <div class="menu-tabs" role="tablist" aria-label="Kategori Menu">
+            <button type="button" class="menu-tab active" data-category="all">Semua Menu</button>
+            <button type="button" class="menu-tab" data-category="paket">Paket Nasi Lengkap</button>
+            <button type="button" class="menu-tab" data-category="lauk">Lauk &amp; Duri Lunak</button>
+            <button type="button" class="menu-tab" data-category="pendamping">Pendamping &amp; Minuman</button>
+          </div>
+
+          <div class="menu-search">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+            <input type="search" id="menuSearchInput" placeholder="Cari ayam bakar, mendoan, kol goreng..." aria-label="Cari menu" />
+          </div>
+        </div>
+
+        <!-- Dynamic Menu Grid rendered by JS -->
+        <div class="menu-grid" id="menuGrid"></div>
+      </div>
+    </section>
+
+    <!-- B2B / Bulk Order Calculator: Nasi Kotak & Acara -->
+    <section class="section catering-section" id="nasi-kotak">
+      <div class="container">
+        <div class="catering-box reveal">
+          <div class="catering-box__info">
+            <span class="eyebrow-tag">LAYANAN NASI KOTAK &amp; KATERING ACARA PEKANBARU</span>
+            <h2 class="catering-box__title">Ada Rapat Kantor, Seminar Kampus, Syukuran, atau Jumat Berkah?</h2>
+            <p class="catering-box__desc">
+              Pesan paket <strong>Nasi Kotak Ayam Luwenak</strong> langsung ke dapur kami dengan harga spesial tanpa potongan komisi aplikasi! Dikemas rapi, higienis, hangat, dan siap diantar tepat waktu ke seluruh area Kota Pekanbaru.
+            </p>
+
+            <ul class="catering-perks">
+              <li>
+                <span class="perk-check">✓</span>
+                <div>
+                  <strong>Harga Langsung Resto (Lebih Hemat)</strong>
+                  <p>Diskon khusus untuk pemesanan mulai 25, 50, hingga 500+ kotak.</p>
+                </div>
+              </li>
+              <li>
+                <span class="perk-check">✓</span>
+                <div>
+                  <strong>Kustomisasi Isi Paket Fleksibel</strong>
+                  <p>Bebas pilih Ayam Goreng/Bakar Tulang Lunak, Lele Kriuk, tambah Mendoan, Ati Ampela, atau air mineral/es teh.</p>
+                </div>
+              </li>
+              <li>
+                <span class="perk-check">✓</span>
+                <div>
+                  <strong>Nota Resmi untuk Instansi &amp; Perusahaan</strong>
+                  <p>Siap melayani pesanan kantor pemerintahan, BUMN, kampus (UNRI, UIN, UIR), dan komunitas di Pekanbaru.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Interactive Catering Estimator Card -->
+          <div class="catering-calc">
+            <h3 class="catering-calc__heading">Simulasi Cepat Paket Nasi Kotak</h3>
+
+            <div class="form-group">
+              <label for="cateringPackage">Pilih Varian Paket Kotak</label>
+              <select id="cateringPackage" class="form-control">
+                <option value="Paket Nasi Kotak Ayam Presto Goreng|36000" selected>Paket Ayam Presto Goreng + Nasi + Tempe + Sambal (Rp 36.000/box)</option>
+                <option value="Paket Nasi Kotak Ayam Presto Bakar|38000">Paket Ayam Presto Bakar + Nasi + Tempe + Sambal (Rp 38.000/box)</option>
+                <option value="Paket Nasi Kotak VIP (Ayam Presto + Mendoan + Air Mineral)|45000">Paket VIP: Ayam Presto + Mendoan + Tahu + Air Mineral (Rp 45.000/box)</option>
+                <option value="Paket Hemat Nasi Kotak Lele Kriuk|24000">Paket Hemat Lele Kriuk + Nasi + Tempe + Sambal (Rp 24.000/box)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <div class="label-row">
+                <label for="cateringQty">Jumlah Pesanan</label>
+                <span class="qty-pill"><strong id="cateringQtyDisplay">30</strong> Kotak</span>
+              </div>
+              <input type="range" id="cateringQty" min="10" max="300" step="5" value="30" class="range-slider" />
+              <div class="range-hints">
+                <span>10 box</span>
+                <span>50+ (Diskon 5%)</span>
+                <span>100+ (Diskon 8%)</span>
+                <span>300 box</span>
+              </div>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="cateringDate">Rencana Tanggal Acara</label>
+                <input type="date" id="cateringDate" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label for="cateringArea">Area Pengantaran (PKU)</label>
+                <input type="text" id="cateringArea" class="form-control" placeholder="Misal: Sudirman / Panam / Gobah" />
+              </div>
+            </div>
+
+            <div class="catering-summary">
+              <div class="catering-summary__row">
+                <span>Estimasi Total <small id="cateringDiscountBadge" class="discount-tag" hidden>Hemat 5%</small></span>
+                <strong class="catering-summary__price" id="cateringTotalText">Rp 1.080.000</strong>
+              </div>
+              <p class="catering-summary__note">*Harga estimasi awal, admin kami siap menyesuaikan budget acara Anda.</p>
+            </div>
+
+            <button type="button" id="cateringOrderBtn" class="btn btn--whatsapp btn--full">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+              <span>Tanya &amp; Booking Nasi Kotak via WhatsApp</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cabang / Locations Section -->
+    <section class="section branches-section" id="cabang">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">LOKASI OUTLET RESMI</span>
+          <h2 class="section-title">Kunjungi Cabang Ayam Luwenak Terdekat di Pekanbaru</h2>
+          <p class="section-subtitle">
+            Klik salah satu cabang di bawah untuk melihat peta lokasi, petunjuk arah Google Maps, serta jam operasional setiap harinya.
+          </p>
+        </div>
+
+        <div class="branches-layout reveal">
+          <div class="branch-list" id="branchList" role="tablist" aria-label="Daftar Cabang Ayam Luwenak">
+            <!-- Rendered / interactive via JS, seeded cleanly for SEO & accessibility -->
+            <button type="button" class="branch-card active" data-branch="sukajadi">
+              <div class="branch-card__header">
+                <span class="branch-badge">Cabang Populer</span>
+                <span class="branch-hours">09.30 – 20.45 WIB</span>
+              </div>
+              <h3 class="branch-card__name">Ayam Luwenak — Sukajadi (Ahmad Dahlan)</h3>
+              <p class="branch-card__addr">Jl. KH. Ahmad Dahlan No. 133H, Kampung Tengah, Kec. Sukajadi, Kota Pekanbaru</p>
+              <span class="branch-card__action">Lihat di Peta →</span>
+            </button>
+
+            <button type="button" class="branch-card" data-branch="gobah">
+              <div class="branch-card__header">
+                <span class="branch-badge">Pusat Kota</span>
+                <span class="branch-hours">09.30 – 20.45 WIB</span>
+              </div>
+              <h3 class="branch-card__name">Ayam Luwenak — Gobah (Ronggowarsito)</h3>
+              <p class="branch-card__addr">Jl. Ronggowarsito, Suka Maju, Kec. Sail, Kota Pekanbaru</p>
+              <span class="branch-card__action">Lihat di Peta →</span>
+            </button>
+
+            <button type="button" class="branch-card" data-branch="paritindah">
+              <div class="branch-card__header">
+                <span class="branch-badge">Area Bukit Raya</span>
+                <span class="branch-hours">09.30 – 20.45 WIB</span>
+              </div>
+              <h3 class="branch-card__name">Ayam Luwenak — Parit Indah</h3>
+              <p class="branch-card__addr">Jl. Datuk Setia Maharaja No. 47E, Tangkerang Labuai, Kec. Bukit Raya, Kota Pekanbaru</p>
+              <span class="branch-card__action">Lihat di Peta →</span>
+            </button>
+          </div>
+
+          <div class="branch-map-panel">
+            <div class="branch-map-frame">
+              <iframe
+                id="branchMapIframe"
+                title="Peta Lokasi Ayam Luwenak Pekanbaru"
+                src="https://maps.google.com/maps?q=Jl.+KH.+Ahmad+Dahlan+No.133H,+Kampung+Tengah,+Sukajadi,+Pekanbaru&t=&z=16&ie=UTF8&iwloc=&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+            <div class="branch-map-footer">
+              <div>
+                <strong id="activeBranchTitle">Cabang Sukajadi (Ahmad Dahlan)</strong>
+                <p id="activeBranchAddress">Jl. KH. Ahmad Dahlan No. 133H, Kampung Tengah, Kec. Sukajadi, Kota Pekanbaru</p>
+              </div>
+              <div class="branch-map-btns">
+                <a id="activeBranchMapsLink" href="https://www.google.com/maps/search/?api=1&query=Ayam+Luwenak+Jl.+KH.+Ahmad+Dahlan+No.133H+Pekanbaru" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">
+                  Buka Google Maps
+                </a>
+                <a id="activeBranchWaLink" href="https://wa.me/6285831840825?text=Halo%20Ayam%20Luwenak%20Cabang%20Sukajadi,%20saya%20mau%20pesan." target="_blank" rel="noopener noreferrer" class="btn btn--outline btn--sm">
+                  Hubungi Cabang
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section reviews-section" id="ulasan">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">ULASAN PELANGGAN</span>
+          <h2 class="section-title">Dipercaya Ribuan Pecinta Kuliner Pekanbaru</h2>
+          <p class="section-subtitle">
+            Rating rata-rata <strong>4.9 dari 5.0</strong> di aplikasi pesan-antar online membuktikan konsistensi rasa dan kualitas Ayam Luwenak sejak 2019.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__quote">
+              “Sesuai banget sama slogannya, tulangnya beneran lunak bisa dikunyah habis! Bumbu prestonya meresap sampai ke dalam, nggak cuma di kulit luar. Ditambah kol goreng sama sambalnya juara!”
+            </p>
+            <div class="review-card__author">
+              <div class="author-avatar">R</div>
+              <div>
+                <strong>Rizky Pratama</strong>
+                <span>Pelanggan Cabang Sukajadi</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__quote">
+              “Langganan makan siang bareng teman-teman kantor di area Gobah. Paket Ayam Bakar Tulang Lunaknya mantap, porsinya mengenyangkan, sudah dapat tempe dan es teh segar. Pengiriman cepat &amp; rapi.”
+            </p>
+            <div class="review-card__author">
+              <div class="author-avatar">N</div>
+              <div>
+                <strong>Nadia Syafitri</strong>
+                <span>Pelanggan Cabang Gobah</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal">
+            <div class="review-card__stars">★★★★★</div>
+            <p class="review-card__quote">
+              “Kemarin pesan 60 nasi kotak buat acara rapat di Parit Indah. Semua peserta suka karena ayamnya empuk banget dan mendoannya masih hangat pas sampai. Admin WA-nya juga ramah dan responsif!”
+            </p>
+            <div class="review-card__author">
+              <div class="author-avatar">H</div>
+              <div>
+                <strong>Bpk. Hendra Wijaya</strong>
+                <span>Pemesan Nasi Kotak — Bukit Raya</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner reveal">
+        <div class="cta-banner__text">
+          <h2>Lapar? Yuk Nikmati Ayam Tulang Lunak Terenak di Pekanbaru Hari Ini!</h2>
+          <p>Pesan langsung lewat website ini ke WhatsApp resmi kami atau kunjungi outlet Ayam Luwenak terdekat.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="#menu" class="btn btn--gold btn--lg">Mulai Pesan Menu</a>
+          <a href="https://wa.me/6285831840825?text=Halo%20Ayam%20Luwenak%20Pekanbaru,%20saya%20ingin%20memesan%20makanan." target="_blank" rel="noopener noreferrer" class="btn btn--outline-light btn--lg">
+            Chat WhatsApp: 0858-3184-0825
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <img src="assets/images/logo.png" alt="Logo Ayam Luwenak" class="footer__logo" />
+        <p class="footer__tagline">
+          <strong>“Lunak Tulang Nya.. Enak Ayam Nya..”</strong><br />
+          Pelopor kuliner Ayam Presto Tulang Lunak favorit di Kota Pekanbaru sejak tahun 2019.
+        </p>
+        <div class="footer__socials">
+          <a href="https://www.instagram.com/ayamluwenakpku/" target="_blank" rel="noopener noreferrer" class="social-pill">
+            Instagram @ayamluwenakpku
+          </a>
+          <a href="https://wa.me/6285831840825" target="_blank" rel="noopener noreferrer" class="social-pill">
+            WA 0858 3184 0825
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navigasi Cepat</h4>
+        <ul>
+          <li><a href="#beranda">Beranda</a></li>
+          <li><a href="#keunggulan">Keunggulan Presto</a></li>
+          <li><a href="#menu">Daftar Menu &amp; Harga</a></li>
+          <li><a href="#nasi-kotak">Nasi Kotak &amp; Katering</a></li>
+          <li><a href="#cabang">Lokasi Cabang PKU</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Cabang Pekanbaru</h4>
+        <ul>
+          <li><strong>Sukajadi:</strong> Jl. KH. Ahmad Dahlan No. 133H</li>
+          <li><strong>Gobah:</strong> Jl. Ronggowarsito, Suka Maju</li>
+          <li><strong>Parit Indah:</strong> Jl. Datuk Setia Maharaja No. 47E</li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Jam Operasional</h4>
+        <p class="footer__hours">
+          Senin – Minggu (Setiap Hari)<br />
+          <strong>09.30 – 20.45 WIB</strong>
+        </p>
+        <p class="footer__note">Melayani Makan di Tempat (Dine-in), Bungkus (Takeaway), GoFood, GrabFood &amp; Pesanan Acara.</p>
+      </div>
+    </div>
+
+    <div class="container footer__bottom">
+      <p>&copy; <span id="currentYear">2026</span> <strong>Ayam Luwenak Pekanbaru</strong>. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Slide-out Cart Drawer for Direct WhatsApp Checkout -->
+  <div class="cart-overlay" id="cartOverlay" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Keranjang Pesanan" aria-hidden="true">
+    <div class="cart-drawer__header">
+      <div>
+        <h3>Pesanan Kamu</h3>
+        <p>Checkout praktis langsung ke WhatsApp cabang</p>
+      </div>
+      <button type="button" class="cart-close" id="cartCloseBtn" aria-label="Tutup Keranjang">&times;</button>
+    </div>
+
+    <div class="cart-drawer__body" id="cartItemsContainer">
+      <!-- Populated dynamically by JS -->
+    </div>
+
+    <div class="cart-drawer__footer" id="cartFooter">
+      <div class="cart-checkout-form">
+        <div class="form-group form-group--compact">
+          <label for="checkoutName">Nama Pemesan</label>
+          <input type="text" id="checkoutName" class="form-control form-control--sm" placeholder="Contoh: Budi" />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-group form-group--compact">
+            <label for="checkoutBranch">Pilih Cabang PKU</label>
+            <select id="checkoutBranch" class="form-control form-control--sm">
+              <option value="Cabang Sukajadi (Jl. KH. Ahmad Dahlan)">Sukajadi (Ahmad Dahlan)</option>
+              <option value="Cabang Gobah (Jl. Ronggowarsito)">Gobah (Ronggowarsito)</option>
+              <option value="Cabang Parit Indah (Jl. Datuk Setia Maharaja)">Parit Indah</option>
+            </select>
+          </div>
+          <div class="form-group form-group--compact">
+            <label for="checkoutMethod">Metode Pesanan</label>
+            <select id="checkoutMethod" class="form-control form-control--sm">
+              <option value="Ambil Sendiri (Takeaway)">Ambil Sendiri</option>
+              <option value="Makan di Tempat (Dine-in)">Makan di Tempat</option>
+              <option value="Pesan Antar (Delivery)">Pesan Antar</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group form-group--compact">
+          <label for="checkoutNotes">Catatan Tambahan (Opsional)</label>
+          <input type="text" id="checkoutNotes" class="form-control form-control--sm" placeholder="Contoh: Sambal pisah, alamat lengkap jika diantar..." />
+        </div>
+      </div>
+
+      <div class="cart-total-row">
+        <span>Total Estimasi</span>
+        <strong id="cartTotalAmount">Rp 0</strong>
+      </div>
+
+      <button type="button" class="btn btn--whatsapp btn--full" id="checkoutWaBtn">
+        <span>Kirim Pesanan ke WhatsApp</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Floating Mobile Bottom Cart Bar -->
+  <div class="mobile-cart-bar" id="mobileCartBar" hidden>
+    <div class="mobile-cart-bar__info">
+      <span class="mobile-cart-bar__count"><strong id="mobileCartCount">0</strong> menu dipilih</span>
+      <strong class="mobile-cart-bar__total" id="mobileCartTotal">Rp 0</strong>
+    </div>
+    <button type="button" class="btn btn--gold btn--sm" id="mobileCartOpenBtn">Lihat Pesanan →</button>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toastNotification" role="status" aria-live="polite"></div>
+
+  <!-- Main JavaScript -->
+  <script src="js/script.js"></script>
+</body>
+</html>
